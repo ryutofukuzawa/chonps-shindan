@@ -1,0 +1,8 @@
+/* App.jsxはインラインスタイル中心で構築。ここは最低限のリセットのみ */
+button {
+  font-family: inherit;
+}
+
+input, textarea, select {
+  font-family: inherit;
+}
